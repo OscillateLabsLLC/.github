@@ -33,6 +33,15 @@ The project is experimental or a demonstration.
 - Provided as-is for learning or inspiration
 - Could be promoted to Active if there's interest and time
 
+### ![Archived](https://img.shields.io/badge/status-archived-lightgrey) Archived
+
+The project is finished and the repository is read-only on GitHub.
+
+- No updates of any kind, including security fixes
+- Issues and pull requests are closed
+- Published releases stay installable, but they get no fixes
+- The README names a replacement when one exists
+
 ## Finding Repositories by Status
 
 Use GitHub topic search to find repositories by status:
@@ -40,3 +49,4 @@ Use GitHub topic search to find repositories by status:
 - [Active repositories](https://github.com/search?q=org%3AOscillateLabsLLC+topic%3Astatus-active)
 - [Security fixes only](https://github.com/search?q=org%3AOscillateLabsLLC+topic%3Astatus-security-fixes-only)
 - [Proof of concept](https://github.com/search?q=org%3AOscillateLabsLLC+topic%3Astatus-poc)
+- [Archived](https://github.com/search?q=org%3AOscillateLabsLLC+topic%3Astatus-archived)
